@@ -1,0 +1,14 @@
+{
+  "merge": {"retire": "short", "keep": "full"},
+  "edits": [
+    {"resource": "A", "field": "title", "old": "Mina V.", "new": "Mina Valewood"},
+    {"resource": "A", "field": "abstract", "old": "Mina V.", "new": "Mina Valewood"},
+    {"resource": "A", "field": "preferred_citation", "old": "Mina V.", "new": "Mina Valewood"},
+    {
+      "resource": "B",
+      "field": "related_1",
+      "old": "Mina V. oral history (OH-A)",
+      "new": "Mina Valewood oral history (OH-A)"
+    }
+  ]
+}

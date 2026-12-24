@@ -1,0 +1,39 @@
+{
+  "agents": {
+    "full": "Mina Valewood",
+    "other": "Mina V.",
+    "kite": "Theo Kite"
+  },
+  "resources": {
+    "A": {
+      "text": {
+        "title": "Mina Valewood oral history",
+        "abstract": "Mina Valewood describes planting the first orchard.",
+        "preferred_citation": "Mina Valewood oral history (OH-A), Orchard Voices."
+      },
+      "links": [
+        {"agent": "full", "role": "creator", "relator": "ive"},
+        {"agent": "full", "role": "subject", "relator": ""}
+      ]
+    },
+    "B": {
+      "text": {
+        "title": "Theo Kite oral history",
+        "related_1": "See Mina Valewood oral history (OH-A) and Mina V. oral history (OH-C).",
+        "related_2": "See also the garden club minutes."
+      },
+      "links": [
+        {"agent": "kite", "role": "creator", "relator": "ive"}
+      ]
+    },
+    "C": {
+      "text": {
+        "title": "Mina V. oral history",
+        "abstract": "Mina V. recalls the summer fruit market."
+      },
+      "links": [
+        {"agent": "other", "role": "creator", "relator": "ive"}
+      ]
+    }
+  }
+}

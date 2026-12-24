@@ -1,0 +1,35 @@
+{
+  "OH-A": {
+    "identity_confirmed": true,
+    "use_approved": true,
+    "expected": {
+      "archival_title": "Mina Valewood oral history",
+      "alma_100": "Valewood, Mina",
+      "alma_245": "Mina Valewood oral history",
+      "alma_544": []
+    }
+  },
+  "OH-B": {
+    "identity_confirmed": true,
+    "use_approved": true,
+    "expected": {
+      "archival_title": "Theo Kite oral history",
+      "alma_100": "Kite, Theo",
+      "alma_245": "Theo Kite oral history",
+      "alma_544": [
+        "See Mina Valewood oral history (OH-A) and Mina V. oral history (OH-C).",
+        "See also the garden club minutes."
+      ]
+    }
+  },
+  "OH-C": {
+    "identity_confirmed": true,
+    "use_approved": false,
+    "expected": {
+      "archival_title": "Mina V. oral history",
+      "alma_100": "V., Mina",
+      "alma_245": "Mina V. oral history",
+      "alma_544": []
+    }
+  }
+}
