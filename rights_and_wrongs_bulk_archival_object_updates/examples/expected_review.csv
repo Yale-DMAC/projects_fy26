@@ -1,0 +1,12 @@
+﻿ao_id,series,box_id,box_barcode,tape_id,title,date,item_barcode,candidate_rows,selected_row,status,reason,proposed_title,proposed_date,barcode_status,duplicate_box_tape
+AO-01,III,BOX-11,BOXCODE-A,HV93 007A,HV93 007A,,,INV-01,INV-01,supported,Unique tape identifier within series,"Launch pilot, first interview",1993-04-08,missing,no
+AO-02,III,BOX-11,BOXCODE-A,HV93 007B,Interview with a launch pilot aboard the Kestrel,1993-04-09,ITEM-B,INV-02,INV-02,supported,Unique tape identifier within series,,,recorded,no
+AO-03,III,BOX-21,BOXCODE-B,HV 054,HV 054,1994-06-01,ITEM-C,INV-03 | INV-04,INV-03,supported,Date distinguishes candidates in the same series,Rigging the east pier ferry,,recorded,yes
+AO-04,III,BOX-21,BOXCODE-B,HV 054,HV 054,1994-06-02,,INV-03 | INV-04,INV-04,supported,Date distinguishes candidates in the same series,Sea trials of the east pier ferry,,missing,yes
+AO-05,IV,BOX-58,BOXCODE-C,HV 175,HV 175,1995-10-18,ITEM-E,INV-05,,held,Conflicting dates,,,recorded,no
+AO-06,III,BOX-45,BOXCODE-D,HV 096,HV 096,,ITEM-F,INV-06,,held,Multiple objects claim the same inventory row,,,recorded,yes
+AO-07,III,BOX-45,BOXCODE-D,HV 096,HV 096,,ITEM-G,INV-06,,held,Multiple objects claim the same inventory row,,,recorded,yes
+AO-08,IV,BOX-60,BOXCODE-E,HV 312,HV 312,,,INV-07 | INV-08,,held,Multiple candidates in the same series,,,missing,no
+AO-09,IV,BOX-60,BOXCODE-E,HV94 013,HV94 013,,,,,held,No matching tape identifier,,,missing,no
+AO-10,IV,BOX-61,BOXCODE-F,HV 500,HV 500,,ITEM-J,INV-10,,held,No candidate in the same series,,,recorded,no
+AO-11,IV,BOX-62,BOXCODE-G,HV 604,HV 604,,,INV-11 | INV-12,INV-12,supported,Unique tape identifier within series,Historic views of the outer pier,1952-05-15,missing,no
