@@ -2,7 +2,7 @@
 
 **Will Nyarko · Special Collections Metadata Services · RITM0414138**
 
-**Fortunoff Video Archive for Holocaust Testimonies · In progress · December 23, 2026**
+Fortunoff Video Archive for Holocaust Testimonies · **In progress** · Last updated 12/23/2026
 
 ## Where else does the name appear?
 
@@ -10,7 +10,7 @@ A person can appear in an oral history description without being linked to it. S
 
 Fortunoff asked us to restore surnames that had been abbreviated to protect survivors’ privacy. Two decisions come first. Do the records identify the same person? Has the archive authorized use of the full name in this description? Where either question remains open, the abbreviated form stays in place.
 
-In one completed stage, I verified **24 citation corrections across 23 production descriptions** on December 8–9, 2026. One description contained two references that needed correction. I compared each saved description with its earlier version and the intended edits. All 24 references had the expected wording. The other notes and all linked agents, including their roles, stayed unchanged in those 23 descriptions.
+I verified **24 citation corrections across 23 production descriptions**. One description contained two references that needed correction. I compared each saved description with its earlier version and the intended edits. All 24 references had the expected wording. The other notes and all linked agents, including their roles, stayed unchanged in those 23 descriptions.
 
 ## One note, two people
 
@@ -36,7 +36,7 @@ A search for “Mina V.” still finds this note after the correction. **That re
 
 I also check that restrictions stay with the right record and cataloging events retain their participants and roles. An identifier can change when a system recreates a link. I compare the content, ownership and relationships before deciding that the result is correct.
 
-### Production results through December 23, 2026
+### Production results through the fifth batch
 
 The project accounted for **2,530 of 3,345 expected pairs** through the fifth completed batch. That includes 2,527 merges and three cases corrected separately. The first five routine batches contributed 227 of those merges. Five other pairs were held before any save. Each batch received an independent check of five merged cases.
 
@@ -52,9 +52,9 @@ I verified **5,737 saved field occurrences across 1,149 bibliographic records**.
 
 ## What can a researcher see?
 
-On December 23, I checked six Quicksearch records against Alma. The titles and preferred citations matched after allowing for whitespace. The six links to Aviary stopped at a security check, so I could not verify what appeared there.
+I checked six Quicksearch records against Alma. The titles and preferred citations matched after allowing for whitespace. The six links to Aviary stopped at a security check, so I could not verify what appeared there.
 
-Earlier exports preserve the text from the day they were made. In a December 7 EAD3 snapshot, the 227 titles and the Related Material notes in 23 other descriptions still had their earlier wording. The resource identifiers stayed the same. A researcher using that snapshot would miss later changes to at least 250 descriptions.
+An EAD3 snapshot taken before the corrections preserved the original wording of all 227 titles and the Related Material notes in 23 other descriptions. The resource identifiers stayed the same. A researcher using that snapshot would miss later changes to at least 250 descriptions.
 
 The citation work and five batches are complete. Other identities, permissions, catalog records and discovery results still need review before the archive can accept the work.
 
