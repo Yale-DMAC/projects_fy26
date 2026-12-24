@@ -2,7 +2,9 @@
 
 **Will Nyarko · Special Collections Metadata Services · INC3249050**
 
-**In progress · December 23, 2026.** The comparison of 2,135 archival objects is complete. Field decisions, testing the update method and verifying changes in production remain open.
+Last updated 12/23/2026
+
+**In progress.** The comparison of 2,135 archival objects is complete. Field decisions, testing the update method and verifying changes in production remain open.
 
 ## What can we describe before we have a barcode?
 

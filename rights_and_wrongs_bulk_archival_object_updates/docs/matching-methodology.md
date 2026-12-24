@@ -2,16 +2,16 @@
 
 [Rights and Wrongs (MS 1821)](../README.md) · [Field crosswalk](field-crosswalk.md)
 
-The December comparison started with 2,135 existing archival objects and 3,219 rows from the primary tape inventory. I kept the original labels alongside the comparison keys. That made it possible to explain why two similar identifiers led to different decisions.
+I compared 2,135 existing archival objects with 3,219 rows from the primary tape inventory. I kept the original labels alongside the comparison keys. That made it possible to explain why two similar identifiers led to different decisions.
 
 ## How I selected inventory rows
 
-1. **Follow the existing record.** I used the archival object URI to connect the May and December records. Of the 2,132 objects linked to boxes, 1,914 had a different displayed box number by December. The box barcodes still agreed across the two captures. Three objects lacked a box link.
+1. **Follow the existing record.** I used the archival object URI to match each record across two snapshots. Of the 2,132 objects linked to boxes, 1,914 showed a different box number in the second snapshot. The box barcodes agreed across both snapshots. Three objects lacked a box link.
 2. **Compare the full identifier.** I kept the project, project year, tape number and letter suffix together. A tape number alone could recur across projects. I accepted a category suffix as a variant only when an older export corroborated the printed identifier, project, tape, category and description. A and B tapes stayed separate.
 3. **Check the description against the record.** I compared the series, creation date and distinctive words in the title. When a project year was absent, a date or subject could support one of several possibilities. A conflicting known year ruled out matching on the number alone.
 4. **Check the match in both directions.** I looked for other objects with a claim on the same source row. An unnumbered tape with similar wording could be a lead, but an existing stronger claim prevented reassignment. Each of the 1,868 selected inventory rows belongs to just one object.
 
-Of the **267 objects without a single supported match**, 13 had no candidate, 137 had one and 117 had several. A lone candidate could still conflict with the series or belong to another object. The December review found support for 78 objects left unmatched in May and set aside 24 earlier one-to-one assignments.
+Of the **267 objects without a single supported match**, 13 had no candidate, 137 had one and 117 had several. A lone candidate could still conflict with the series or belong to another object. On a second pass, I found support for 78 previously unmatched objects and set aside 24 earlier one-to-one assignments.
 
 ## When the description is clearer than the identity
 

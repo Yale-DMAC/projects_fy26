@@ -6,9 +6,9 @@ Each decision belongs to one archival object and one field. Keep the current val
 
 ## The seven requested fields
 
-The figures below count proposed changes from the December comparison. One object can appear in several rows. The barcode row counts gaps.
+The figures below count proposed changes by field. One object can appear in several rows. The barcode row counts gaps.
 
-| ArchivesSpace field | Evidence and decision | December review |
+| ArchivesSpace field | Evidence and decision | Proposed changes or gaps |
 | --- | --- | ---: |
 | Title | Compare the inventory description with the existing wording. Keep meaningful details and question discrepancies. Preserve the tape label in the child indicator when proposing a descriptive title. | 1,840 proposed changes |
 | Creation date | Compare the footage date with the existing expression and supporting evidence. Preserve uncertainty when only an approximate date is known. | 27 replacements for “Undated” and 8 other revisions |
