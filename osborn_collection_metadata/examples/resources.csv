@@ -1,0 +1,4 @@
+resource_uri,title,call_number,ead_location,ead_id,dates_expression,dates_begin,dates_end,languages,extent
+/fiction/resources/1,Windmill correspondence,AIR 3,https://hdl.handle.net/demo/fiction/windmill,windmill,1890s,1890,1899,eng,2 boxes
+/fiction/resources/2,Harbor survey records,SEA 9,https://hdl.handle.net/demo/fiction/tides,tides,,1912,1913,fre ⟐ eng,1 folder
+/fiction/resources/3,Bell makers' association records,BELL 2,,bells,undated,,,eng,3 boxes
