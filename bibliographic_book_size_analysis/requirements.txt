@@ -1,0 +1,2 @@
+# Only the tests require an external package.
+pytest>=8

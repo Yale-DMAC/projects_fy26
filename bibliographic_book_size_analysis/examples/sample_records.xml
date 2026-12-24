@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<collection xmlns="http://www.loc.gov/MARC21/slim">
+  <!-- Fictional records reduced to the fields used by this example. -->
+  <record>
+    <controlfield tag="001">0001</controlfield>
+    <datafield tag="300" ind1=" " ind2=" "><subfield code="c">65 mm.</subfield></datafield>
+  </record>
+  <record>
+    <controlfield tag="001">0002</controlfield>
+    <datafield tag="300" ind1=" " ind2=" "><subfield code="c">19-1/2 cm.</subfield></datafield>
+  </record>
+  <record>
+    <controlfield tag="001">0003</controlfield>
+    <datafield tag="300" ind1=" " ind2=" "><subfield code="c">595 × 435 mm.</subfield></datafield>
+  </record>
+  <record>
+    <controlfield tag="001">0004</controlfield>
+    <datafield tag="300" ind1=" " ind2=" "><subfield code="c">950 × 520 mm.</subfield></datafield>
+  </record>
+  <record>
+    <controlfield tag="001">0005</controlfield>
+    <datafield tag="300" ind1=" " ind2=" "><subfield code="c">folio</subfield></datafield>
+  </record>
+  <record>
+    <controlfield tag="001">0006</controlfield>
+    <datafield tag="300" ind1=" " ind2=" "><subfield code="a">128 pages</subfield></datafield>
+  </record>
+  <record>
+    <controlfield tag="001">0007</controlfield>
+    <datafield tag="300" ind1=" " ind2=" "><subfield code="c">24 in.</subfield></datafield>
+  </record>
+  <record>
+    <controlfield tag="001">0008</controlfield>
+    <datafield tag="300" ind1=" " ind2=" "><subfield code="c">9 × 7 × 3 cm</subfield></datafield>
+  </record>
+</collection>

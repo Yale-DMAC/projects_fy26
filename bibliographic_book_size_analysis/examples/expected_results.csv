@@ -1,0 +1,9 @@
+record_number,mms_id,raw_value,height_cm,height_inches,category,parsing_notes
+1,0001,65 mm.,6.50,2.56,very_small,single_value
+2,0002,19-1/2 cm.,19.50,7.68,normal,single_value
+3,0003,595 × 435 mm.,59.50,23.43,normal,pair_first
+4,0004,950 × 520 mm.,95.00,37.40,very_large,pair_first
+5,0005,folio,,,unparseable,unparseable
+6,0006,,,,unparseable,missing_300_c
+7,0007,24 in.,60.96,24.00,normal,single_value
+8,0008,9 × 7 × 3 cm,9.00,3.54,normal,triple_first
