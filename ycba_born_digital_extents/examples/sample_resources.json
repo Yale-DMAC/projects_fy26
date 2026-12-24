@@ -1,0 +1,73 @@
+[
+  {
+    "jsonmodel_type": "resource",
+    "uri": "/repositories/999/resources/1",
+    "id_0": "DEMO",
+    "id_1": "001",
+    "title": "Harbour Sound Project records",
+    "extents": [
+      {"number": "3.5", "extent_type": "linear_feet", "portion": "part", "container_summary": "4 boxes"},
+      {"number": "18", "extent_type": "gigabytes", "portion": "part", "container_summary": "12 GB of born-digital sessions and 6 GB of digitized tapes"}
+    ]
+  },
+  {
+    "jsonmodel_type": "resource",
+    "uri": "/repositories/999/resources/2",
+    "id_0": "DEMO",
+    "id_1": "002",
+    "title": "Lantern Society minutes",
+    "extents": [
+      {"number": "2", "extent_type": "linear_feet", "portion": "whole"}
+    ],
+    "notes": [
+      {"type": "scopecontent", "subnotes": [{"content": "Includes born-digital minutes on a USB drive."}]}
+    ]
+  },
+  {
+    "jsonmodel_type": "resource",
+    "uri": "/repositories/999/resources/3",
+    "id_0": "DEMO",
+    "id_1": "003",
+    "title": "North Field design files",
+    "extents": [
+      {"number": "0.1", "extent_type": "gigabytes", "portion": "part"},
+      {"number": "0.2", "extent_type": "gigabytes", "portion": "part"},
+      {"number": "75", "extent_type": "megabytes", "portion": "part"}
+    ]
+  },
+  {
+    "jsonmodel_type": "resource",
+    "uri": "/repositories/999/resources/4",
+    "id_0": "DEMO",
+    "id_1": "004",
+    "title": "River Studio papers",
+    "extents": [
+      {"number": "4", "extent_type": "linear_feet", "portion": "whole"},
+      {"number": "4", "extent_type": "linear_feet", "portion": "whole"}
+    ]
+  },
+  {
+    "jsonmodel_type": "resource",
+    "uri": "/repositories/999/resources/5",
+    "id_0": "DEMO",
+    "id_1": "005",
+    "title": "Orchard Club files",
+    "extents": [{"number": "0", "extent_type": "megabytes", "portion": "whole"}]
+  },
+  {
+    "jsonmodel_type": "resource",
+    "uri": "/repositories/999/resources/6",
+    "id_0": "DEMO",
+    "id_1": "006",
+    "title": "Seafront theatre photographs",
+    "extents": [{"extent_type": "gigabytes", "portion": "whole"}]
+  },
+  {
+    "jsonmodel_type": "resource",
+    "uri": "/repositories/999/resources/7",
+    "id_0": "DEMO",
+    "id_1": "007",
+    "title": "Hilltop workshop recordings",
+    "extents": [{"number": "about 9", "extent_type": "gigabytes", "portion": "whole"}]
+  }
+]
