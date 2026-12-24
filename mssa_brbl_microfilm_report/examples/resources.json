@@ -1,0 +1,91 @@
+[
+  {
+    "uri": "/fiction/resources/1",
+    "title": "West Pier weather logs",
+    "jsonmodel_type": "resource",
+    "notes": [
+      {
+        "type": "accessrestrict",
+        "subnotes": [
+          {"jsonmodel_type": "note_text", "content": "The original volumes are fragile."},
+          {"jsonmodel_type": "note_text", "content": "Patrons must use the microfilm."}
+        ]
+      },
+      {
+        "type": "altformavail",
+        "subnotes": [
+          {"content": "A microfilm copy of volume 1 is available in the reading room."}
+        ]
+      },
+      {
+        "type": "altformavail",
+        "subnotes": [
+          {"content": "Volumes 2 and 3 were microfilmed together on two microfilm reels."}
+        ]
+      }
+    ]
+  },
+  {
+    "uri": "/fiction/resources/2",
+    "title": "Millbridge ferry accounts",
+    "notes": [
+      {"type": "userestrict", "subnotes": [{"content": "Readers may purchase scans from the microfilm at cost."}]}
+    ]
+  },
+  {
+    "uri": "/fiction/resources/3",
+    "title": "Harbor bells registers",
+    "notes": [
+      {"type": "altformavail", "subnotes": [{"content": "Microfilm is no longer available for sale."}]}
+    ]
+  },
+  {
+    "uri": "/fiction/resources/4",
+    "title": "River school circulars",
+    "notes": [
+      {"type": "altformavail", "content": ["Microfiche copies are available."]}
+    ]
+  },
+  {
+    "uri": "/fiction/resources/5",
+    "title": "Boatyard interviews",
+    "notes": [
+      {"type": "accessrestrict", "subnotes": [{"content": "Consult staff before playing the microcassettes."}]}
+    ]
+  },
+  {
+    "uri": "/fiction/resources/6",
+    "title": "Marsh flora survey",
+    "notes": [
+      {"type": "accessrestrict", "subnotes": [{"content": "Handle the microscope slides with care."}]}
+    ]
+  },
+  {
+    "uri": "/fiction/resources/7",
+    "title": "Windmill plans",
+    "notes": [
+      {"type": "altformavail", "subnotes": [{"content": "Request microfilmfrom the reference desk."}]}
+    ]
+  },
+  {
+    "uri": "/fiction/resources/8",
+    "title": "New Quay wharf ledgers",
+    "notes": [
+      {"type": "accessrestrict", "subnotes": [{"content": "Patrons must use HM DEMO-9001."}]}
+    ]
+  },
+  {
+    "uri": "/fiction/resources/9",
+    "title": "Boat club minutes",
+    "notes": [
+      {"type": "scopecontent", "subnotes": [{"content": "Includes a microfilm of the first logbook."}]}
+    ]
+  },
+  {
+    "uri": "/fiction/resources/10",
+    "title": "Clockmakers' guild archives",
+    "notes": [
+      {"type": "altformavail", "subnotes": [{"content": "Copies on microfilm and microfiche may be requested."}]}
+    ]
+  }
+]

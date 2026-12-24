@@ -1,5 +1,5 @@
 # SCMS FY26 Project Repo
-Last updated 06/03/2026 by Kylene Hutchinson
+Last updated 12/23/2026 by Will Nyarko
 
 ## Overview
 These are projects and tasks worked on by the SCMS unit during the Fiscal Year July 2025 - June 2026.  
@@ -21,6 +21,7 @@ These are projects and tasks worked on by the SCMS unit during the Fiscal Year J
 | [Resource Report](/resource_report) | Kylene Hutchinson | ArchivesSpace | Creates a report about a specific resource. |
 | [Goobi Export Report](/goobi_export_report) | Kylene Hutchinson | ArchivesSpace | Recreates the Goobi Export report but with certain fields fixed. |
 | [DBText Migration](/dbtext) | Kylene Hutchinson | ArchivesSpace | Migrates XML records in ArchivesSpace for DBText. |
+| [MSSA and BRBL Microfilm Report](/mssa_brbl_microfilm_report) | Will Nyarko | ArchivesSpace / Python | RITM0415051. Identified 280 collection descriptions for review of microfilm access and reproduction instructions. Includes an offline search tool and fictional examples that preserve each note’s wording and field. |
 | [Rights and Wrongs — Bulk Archival Object Updates (MS 1821)](/rights_and_wrongs_bulk_archival_object_updates) | Will Nyarko | ArchivesSpace / EAD3 / Python | INC3249050. Compared 2,135 archival objects with a legacy tape inventory. Includes an offline example showing how to review descriptions and item barcodes separately. Updates remain pending. |
 | [Fortunoff — Restoring Personal Names Across ArchivesSpace, Alma and Discovery Systems](/fortunoff_agent_records) | Will Nyarko | ArchivesSpace / Alma / Quicksearch / Python | RITM0414138. Follow a name correction through agent merges, related citations, catalog fields and search. Two offline checkers use fictional records to show what must survive a correction and when to pause for review. |
 | [Reviewing ArchivesSpace Digital Object Documentation](/archivespace_digital_object_documentation_review) | Will Nyarko | ArchivesSpace / Preservica | INC3240395. Reviewed two manual sections on creating and linking Digital Objects. Includes a guide for checking when staff should edit a record and when to follow a synchronization workflow. |
