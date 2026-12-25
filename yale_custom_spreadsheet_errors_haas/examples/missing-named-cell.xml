@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+          xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+  <!-- Synthetic XML input for Excel-to-DSC. The year_begin test cell is F2. -->
+  <Names>
+    <NamedRange ss:Name="date_expression" ss:RefersTo="=ContainerList!R1C5:R2C5"/>
+    <NamedRange ss:Name="month_begin" ss:RefersTo="=ContainerList!R1C7:R2C7"/>
+    <NamedRange ss:Name="day_begin" ss:RefersTo="=ContainerList!R1C8:R2C8"/>
+    <NamedRange ss:Name="year_end" ss:RefersTo="=ContainerList!R1C9:R2C9"/>
+    <NamedRange ss:Name="month_end" ss:RefersTo="=ContainerList!R1C10:R2C10"/>
+    <NamedRange ss:Name="day_end" ss:RefersTo="=ContainerList!R1C11:R2C11"/>
+    <NamedRange ss:Name="bulk_year_begin" ss:RefersTo="=ContainerList!R1C12:R2C12"/>
+    <NamedRange ss:Name="bulk_month_begin" ss:RefersTo="=ContainerList!R1C13:R2C13"/>
+    <NamedRange ss:Name="bulk_day_begin" ss:RefersTo="=ContainerList!R1C14:R2C14"/>
+    <NamedRange ss:Name="bulk_year_end" ss:RefersTo="=ContainerList!R1C15:R2C15"/>
+    <NamedRange ss:Name="bulk_month_end" ss:RefersTo="=ContainerList!R1C16:R2C16"/>
+    <NamedRange ss:Name="bulk_day_end" ss:RefersTo="=ContainerList!R1C17:R2C17"/>
+    <NamedRange ss:Name="instance_type" ss:RefersTo="=ContainerList!R1C18:R2C18"/>
+    <NamedRange ss:Name="container_1_type" ss:RefersTo="=ContainerList!R1C19:R2C19"/>
+    <NamedRange ss:Name="container_profile" ss:RefersTo="=ContainerList!R1C20:R2C20"/>
+    <NamedRange ss:Name="barcode" ss:RefersTo="=ContainerList!R1C21:R2C21"/>
+    <NamedRange ss:Name="container_2_type" ss:RefersTo="=ContainerList!R1C23:R2C23"/>
+    <NamedRange ss:Name="container_3_type" ss:RefersTo="=ContainerList!R1C25:R2C25"/>
+    <NamedRange ss:Name="extent_number" ss:RefersTo="=ContainerList!R1C27:R2C27"/>
+    <NamedRange ss:Name="extent_value" ss:RefersTo="=ContainerList!R1C28:R2C28"/>
+    <NamedRange ss:Name="generic_extent" ss:RefersTo="=ContainerList!R1C29:R2C29"/>
+    <NamedRange ss:Name="component_id" ss:RefersTo="=ContainerList!R1C53:R2C53"/>
+    <NamedRange ss:Name="system_id" ss:RefersTo="=ContainerList!R1C56:R2C56"/>
+  </Names>
+  <Worksheet ss:Name="ContainerList">
+    <Table>
+      <Row>
+        <Cell ss:Index="1"><Data ss:Type="String">hierarchy</Data></Cell>
+        <Cell ss:Index="2"><Data ss:Type="String">level</Data></Cell>
+        <Cell ss:Index="3"><Data ss:Type="String">identifier</Data></Cell>
+        <Cell ss:Index="4"><Data ss:Type="String">title</Data></Cell>
+        <Cell ss:Index="5"><Data ss:Type="String">date expression</Data><NamedCell ss:Name="date_expression"/></Cell>
+        <Cell ss:Index="6"><Data ss:Type="String">year begin</Data></Cell>
+        <Cell ss:Index="7"><Data ss:Type="String">month begin</Data><NamedCell ss:Name="month_begin"/></Cell>
+        <Cell ss:Index="8"><Data ss:Type="String">day begin</Data><NamedCell ss:Name="day_begin"/></Cell>
+        <Cell ss:Index="9"><Data ss:Type="String">year end</Data><NamedCell ss:Name="year_end"/></Cell>
+        <Cell ss:Index="10"><Data ss:Type="String">month end</Data><NamedCell ss:Name="month_end"/></Cell>
+        <Cell ss:Index="11"><Data ss:Type="String">day end</Data><NamedCell ss:Name="day_end"/></Cell>
+        <Cell ss:Index="12"><Data ss:Type="String">bulk year begin</Data><NamedCell ss:Name="bulk_year_begin"/></Cell>
+        <Cell ss:Index="13"><Data ss:Type="String">bulk month begin</Data><NamedCell ss:Name="bulk_month_begin"/></Cell>
+        <Cell ss:Index="14"><Data ss:Type="String">bulk day begin</Data><NamedCell ss:Name="bulk_day_begin"/></Cell>
+        <Cell ss:Index="15"><Data ss:Type="String">bulk year end</Data><NamedCell ss:Name="bulk_year_end"/></Cell>
+        <Cell ss:Index="16"><Data ss:Type="String">bulk month end</Data><NamedCell ss:Name="bulk_month_end"/></Cell>
+        <Cell ss:Index="17"><Data ss:Type="String">bulk day end</Data><NamedCell ss:Name="bulk_day_end"/></Cell>
+        <Cell ss:Index="18"><Data ss:Type="String">instance type</Data><NamedCell ss:Name="instance_type"/></Cell>
+        <Cell ss:Index="19"><Data ss:Type="String">container 1 type</Data><NamedCell ss:Name="container_1_type"/></Cell>
+        <Cell ss:Index="20"><Data ss:Type="String">container profile</Data><NamedCell ss:Name="container_profile"/></Cell>
+        <Cell ss:Index="21"><Data ss:Type="String">barcode</Data><NamedCell ss:Name="barcode"/></Cell>
+        <Cell ss:Index="23"><Data ss:Type="String">container 2 type</Data><NamedCell ss:Name="container_2_type"/></Cell>
+        <Cell ss:Index="25"><Data ss:Type="String">container 3 type</Data><NamedCell ss:Name="container_3_type"/></Cell>
+        <Cell ss:Index="27"><Data ss:Type="String">extent number</Data><NamedCell ss:Name="extent_number"/></Cell>
+        <Cell ss:Index="28"><Data ss:Type="String">extent value</Data><NamedCell ss:Name="extent_value"/></Cell>
+        <Cell ss:Index="29"><Data ss:Type="String">generic extent</Data><NamedCell ss:Name="generic_extent"/></Cell>
+        <Cell ss:Index="53"><Data ss:Type="String">component id</Data><NamedCell ss:Name="component_id"/></Cell>
+        <Cell ss:Index="56"><Data ss:Type="String">system id</Data><NamedCell ss:Name="system_id"/></Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1"><Data ss:Type="String">1</Data></Cell>
+        <Cell ss:Index="2"><Data ss:Type="String">file</Data></Cell>
+        <Cell ss:Index="3"><Data ss:Type="String">EX-01</Data></Cell>
+        <Cell ss:Index="4"><Data ss:Type="String">Exhibition sketches</Data></Cell>
+        <Cell ss:Index="5"><Data ss:Type="String">undated</Data><NamedCell ss:Name="date_expression"/></Cell>
+        <Cell ss:Index="6"></Cell>
+      </Row>
+    </Table>
+  </Worksheet>
+</Workbook>
