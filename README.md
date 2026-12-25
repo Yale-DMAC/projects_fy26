@@ -1,5 +1,5 @@
 # SCMS FY26 Project Repo
-Last updated 12/23/2026 by Will Nyarko
+Last updated 12/25/2026 by Will Nyarko
 
 ## Overview
 These are projects and tasks worked on by the SCMS unit during the Fiscal Year July 2025 - June 2026.  
@@ -21,6 +21,7 @@ These are projects and tasks worked on by the SCMS unit during the Fiscal Year J
 | [Resource Report](/resource_report) | Kylene Hutchinson | ArchivesSpace | Creates a report about a specific resource. |
 | [Goobi Export Report](/goobi_export_report) | Kylene Hutchinson | ArchivesSpace | Recreates the Goobi Export report but with certain fields fixed. |
 | [DBText Migration](/dbtext) | Kylene Hutchinson | ArchivesSpace | Migrates XML records in ArchivesSpace for DBText. |
+| [PDF Request Functionality](/pdf_request_functionality) | Will Nyarko | EAD / oXygen / Apache FOP / Aeon / Python | RITM0418641. Investigated Aeon links in PDF finding aids. Includes an offline utility that counts request destinations and flags missing routing fields without displaying request data. |
 | [Bibliographic Book Size Analysis](/bibliographic_book_size_analysis) | Will Nyarko | Alma / MARCXML / Python | RITM0417097. Identified unusually small and large books for an exhibition using MARC 300 `$c` dimensions. Includes an offline Python tool, sample records and tests. |
 | [Analytic Record Location](/analytic_record_location) | Will Nyarko | Alma / MARC Holdings | RITM0410633. Investigated why a search for 76 analytic records returned 80 holdings. Includes a checklist for verifying record scope and location codes before a batch change. |
 | [YCBA Born-Digital Extents](/ycba_born_digital_extents) | Will Nyarko | ArchivesSpace / Python | RITM0389013. Reported collection-level extents for YCBA Institutional Archives. Includes an offline tool and fictional examples showing how to distinguish recorded digital size from born-digital content. |
