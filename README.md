@@ -21,6 +21,7 @@ These are projects and tasks worked on by the SCMS unit during the Fiscal Year J
 | [Resource Report](/resource_report) | Kylene Hutchinson | ArchivesSpace | Creates a report about a specific resource. |
 | [Goobi Export Report](/goobi_export_report) | Kylene Hutchinson | ArchivesSpace | Recreates the Goobi Export report but with certain fields fixed. |
 | [DBText Migration](/dbtext) | Kylene Hutchinson | ArchivesSpace | Migrates XML records in ArchivesSpace for DBText. |
+| [Finding Aid Validation](/finding_aid_validation) | Will Nyarko | ArchivesSpace / EAD3 | RITM0416134. Corrected a scope note and restored nightly publication of all 262 components of the Pugin family archive (MSS 44). |
 | [Yale Custom Spreadsheet Errors — Haas](/yale_custom_spreadsheet_errors_haas) | Will Nyarko | Excel / oXygen / ArchivesSpace | RITM0410969. Diagnosed a nonbreaking space that blocked Excel-to-EAD conversion and showed how missing template names cause a second failure. |
 | [Fini Correspondence](/fini_correspondence) | Will Nyarko | Excel / oXygen / ArchivesSpace | RITM0425765. Scans workbooks and XML for nonbreaking spaces in date fields and missing hierarchy levels that can leave titles out of EAD. |
 | [Missing Subseries Title — Lex Hixon Papers](/missing_subseries_title) | Will Nyarko | ArchivesSpace / EAD3 | RITM0423834. Traced a missing subseries title from its child record, restored it through the ArchivesSpace API and verified that the surrounding description remained unchanged. |
